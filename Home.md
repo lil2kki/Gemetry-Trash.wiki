@@ -1,1 +1,1 @@
-Welcome to the Gemetry-Trash wiki!
+а по ебалу?
